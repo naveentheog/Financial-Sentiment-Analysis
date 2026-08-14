@@ -1,0 +1,21 @@
+# environments
+.venv/
+venv/
+env/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# the dataset is gated and licensed -- do not redistribute
+data/
+results/splits.parquet
+
+# notebooks
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
+.claude/
